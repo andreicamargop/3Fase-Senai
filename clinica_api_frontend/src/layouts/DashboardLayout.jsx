@@ -1,5 +1,6 @@
 import { Outlet } from "react-router"
 import { useAuth } from "../contexts/AuthContext"
+import SideMenu from "../components/SideMenu/SideMenu"
 
 
 const DashboardLayout = () => {
